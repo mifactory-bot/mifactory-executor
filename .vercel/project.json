@@ -1,0 +1,16 @@
+{
+  "projectId": "prj_Dl139ZcMgzYdR8pymOnoptIgAZLP",
+  "orgId": "team_T41w05tntmeZiV4iyfXpgdEn",
+  "projectName": "mifactory-executor",
+  "settings": {
+    "createdAt": 1773205814750,
+    "framework": null,
+    "devCommand": null,
+    "installCommand": null,
+    "buildCommand": null,
+    "outputDirectory": null,
+    "rootDirectory": null,
+    "directoryListing": false,
+    "nodeVersion": "24.x"
+  }
+}
